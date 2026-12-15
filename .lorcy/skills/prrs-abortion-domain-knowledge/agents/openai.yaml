@@ -1,0 +1,6 @@
+interface:
+  display_name: "PRRS Abortion Domain Knowledge"
+  short_description: "Risk definition, PRRS context, feature semantics, field evaluation"
+  default_prompt: "Use $prrs-abortion-domain-knowledge to review the risk definition, PRRS context, feature semantics, data quality, and field evaluation of the pig-farm abortion risk-alert task."
+policy:
+  allow_implicit_invocation: true
